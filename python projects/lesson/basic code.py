@@ -1,0 +1,5 @@
+print("==== * my daily routine * ====")
+print("😊i wake up i clean my room")
+print("i get ready for school🚌")
+print("i love sketching for about half an hour🖼️")
+print("i play for a bit and do my homework")
